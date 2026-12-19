@@ -1,0 +1,23 @@
+[Unit]
+Description=Watch a Markdown vault, index changes in a memory kernel and maintain a local overview.
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/obsidian-bridge
+Environment=BRIDGE_KERNEL_URL=http://127.0.0.1:18791
+Environment=BRIDGE_TIER_NAME=small
+Environment=BRIDGE_CHUNK_CHARS=300
+Environment=BRIDGE_MIN_CHUNK=40
+Environment=BRIDGE_POLL_MS=2000
+Environment=BRIDGE_GARDENER_MIN=360
+Environment=BRIDGE_BATCH_NOTES=500
+# Set BRIDGE_TENANT and BRIDGE_KERNEL_TOKEN and BRIDGE_VAULT_PATH in the private file below.
+EnvironmentFile=%h/.config/obsidian-bridge-%i.env
+UMask=0077
+NoNewPrivileges=yes
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

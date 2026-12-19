@@ -1,0 +1,21 @@
+{
+  "skill": "bubu-cell-master-playbook",
+  "versions": {
+    "0.3.1-mrna": {
+      "coreHash": "sha256:8b0e7335ed2641751a0ac136a7509c80edd8dea3a6c12e622ab95c7b14dce620",
+      "coreSha3_512": "sha3-512:41ac62ed4ab40f8a26bab6563fd3cbdd17a54d49ea64ae30390258fea15a29d3a8cb5e7f965de6dc97b21eb0e712b1416d5c80242eda5102ad7332747c12f6ce",
+      "piAnchor": "585101ab3a3218de",
+      "transcripts": {
+        "references/final-review.md": "sha256:cdeb548bcdd239f97d6b60f4a996013300c464d8a2758fdbc59eaaf24ded7814",
+        "references/p1-dna-core.md": "sha256:7a780e84bca97c3d267f46616e8add6fb98e39d087ae8b45dc04acf9db60cbcc",
+        "references/p2-mrna-recall.md": "sha256:a5a159cab00eafe783c8a04620c40acb101a11b2f7c227180be2e88049e8258c",
+        "references/p3-vault-bridge.md": "sha256:a94dc777dbd539a37b927a219f5320f89cf00060e37044d029abc645ffa20f2b",
+        "references/p4-agent-mesh.md": "sha256:0c4e88a7f89b3a0c99de58a290bc7b97241735176d81e4a89f6b1df5b45513cf"
+      },
+      "assets": {}
+    }
+  },
+  "history": [],
+  "activeVersion": "0.3.1-mrna",
+  "immutableCore": true
+}
